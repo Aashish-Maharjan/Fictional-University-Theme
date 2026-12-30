@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/README.md
+!/mu-plugins/
+!/themes/
+/themes/*
+!/themes/fictional-university-theme/
+node_modules/
+.env
+.DS_Store
